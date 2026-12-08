@@ -4,6 +4,8 @@
 
 Every day brings a fresh 7×7 architectural blueprint where pressure plates must be held simultaneously to unlock linked gates—but you only have **one** body. Move onto a plate, press **REWIND**, and your past self replays your recorded actions as an amber **Echo** while you run the next loop in real time.
 
+**▶ Play now:** [Demo Post on r/echostep_dev](https://www.reddit.com/r/echostep_dev/comments/1yfqpdj/echo_step_bp01_first_reflection_20261208/) · **App Listing:** [developers.reddit.com/apps/echo-step-daily](https://developers.reddit.com/apps/echo-step-daily)
+
 ---
 
 ## How to Play
